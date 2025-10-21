@@ -1,0 +1,14 @@
+/* Import Font Poppins (fallback sudah disiapkan di HTML) */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Jarak kecil antar card */
+.card {
+    margin-bottom: 20px;
+}
+
+/* Agar teks judul tidak terlalu panjang */
+.card-title {
+    font-weight: 600;
+}
